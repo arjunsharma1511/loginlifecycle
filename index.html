@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101723">
+<title>Pass Trace | The 10:03 Request</title>
+<link rel="stylesheet" href="style.css">
+<script src="missions.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./" aria-label="Pass Trace home"><span>↗</span> PASS TRACE</a>
+  <span class="edition">BLUEBIRD BOOKS / TRAINING LAB</span>
+  <span id="status">0 / 12 flags</span>
+</header>
+<main>
+  <section class="hero">
+    <div class="intro">
+      <p class="eyebrow" id="eyebrow">AUTHENTICATION INVESTIGATION</p>
+      <h1 id="title">The 10:03<br><em>request.</em></h1>
+      <p id="lede">Priya signed out of Bluebird Books at 10:02. One minute later, the shop rejected a session while its orders API accepted a token. Follow both credentials and explain the difference.</p>
+      <div id="introActions"><button class="primary" id="start">Enter the lab <span aria-hidden="true">↗</span></button><span class="subtle">12 missions • work at your own pace</span></div>
+    </div>
+    <div class="visual" aria-hidden="true">
+      <div class="mesh"></div><div class="orbit one"></div><div class="orbit two"></div><div class="orbit three"></div>
+      <div class="signal"><span id="heroIcon">↗</span><small id="heroLabel">LIVE SIMULATION</small></div>
+      <div id="route" class="route"><span>Browser</span><span>Identity</span><span>Orders API</span></div>
+    </div>
+  </section>
+  <div id="workspace" class="workspace" hidden>
+    <nav class="sidebar" aria-label="Missions">
+      <p class="eyebrow">MISSION MAP</p>
+      <progress id="progress" max="12" value="0" aria-label="Flags captured"></progress>
+      <div id="map"></div>
+    </nav>
+    <div id="mission" tabindex="-1"></div>
+  </div>
+</main>
+<footer>Pass Trace · Fictional records · <a href="https://www.rfc-editor.org/rfc/rfc7519.html">JWT reference</a> · <a href="https://www.rfc-editor.org/rfc/rfc6750.html">Bearer token reference</a> · <a href="https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html">Session management reference</a></footer>
+<noscript>Enable JavaScript to use the simulated console.</noscript>
+</body>
+</html>
